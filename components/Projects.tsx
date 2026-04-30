@@ -143,7 +143,7 @@ const Projects = () => {
           className="text-center mt-12"
         >
           <motion.a
-            href="https://github.com/anubhav"
+            href="https://github.com/anubhavdwivedi689"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 border border-border rounded-lg hover:border-primary transition-colors duration-200"
